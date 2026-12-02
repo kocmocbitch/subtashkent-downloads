@@ -7,7 +7,7 @@ SUBTASHKENT is a 3D projection studio for artwork and custom typography. Project
 Run this command in Terminal on a Mac:
 
 ```sh
-curl -fsSL https://github.com/kocmocbitch/subtashkent-downloads/releases/latest/download/install-macos.sh | /bin/bash
+curl -fsSL https://github.com/kocmocbitch/subtashkent-downloads/releases/latest/download/install-macos.sh | /bin/sh
 ```
 
 The installer places **SUBTASHKENT.app** in your user Applications folder. The app includes its scenes and typeface and works offline. Run the same command again to install a newer release.
