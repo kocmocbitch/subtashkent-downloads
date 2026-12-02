@@ -1,6 +1,6 @@
 # SUBTASHKENT for macOS
 
-SUBTASHKENT is a 3D projection studio for artwork and custom typography. Project SVGs, images, or text onto seven spaces, move the projector and camera independently, and export square 2048 × 2048 PNG stills.
+SUBTASHKENT is a 3D projection studio for artwork and custom typography. Project SVGs, images, or text onto seven spaces, move the projector and camera independently, and frame stills for record covers or Bandcamp release-page backgrounds. The cover preset exports at 2048 × 2048. The background preset offers 1280 × 1440 and 1920 × 1440, with a page-width guide and JPEG exports under 2 MB.
 
 ## Install
 
