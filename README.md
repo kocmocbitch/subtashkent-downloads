@@ -1,2 +1,15 @@
-# subtashkent-downloads
-Public macOS downloads for SUBTASHKENT, a 3D projection studio. Includes the universal app and its single-command installer.
+# SUBTASHKENT for macOS
+
+SUBTASHKENT is a 3D projection studio for artwork and custom typography. Project SVGs, images, or text onto seven spaces, move the projector and camera independently, and export square 2048 × 2048 PNG stills.
+
+## Install
+
+Run this command in Terminal on a Mac:
+
+```sh
+curl -fsSL https://github.com/kocmocbitch/subtashkent-downloads/releases/latest/download/install-macos.sh | /bin/bash
+```
+
+The installer places **SUBTASHKENT.app** in your user Applications folder. The app includes its scenes and typeface and works offline. Run the same command again to install a newer release.
+
+The [latest release](https://github.com/kocmocbitch/subtashkent-downloads/releases/latest) also includes the universal app as a ZIP for manual installation.
