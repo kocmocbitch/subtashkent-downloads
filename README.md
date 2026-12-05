@@ -12,6 +12,6 @@ Run this command in Terminal on a Mac:
 curl -fsSL https://github.com/kocmocbitch/subtashkent-downloads/releases/latest/download/install-macos.sh | /bin/sh
 ```
 
-The installer places **SUBTASHKENT.app** in your user Applications folder. The app includes its scenes and typeface and works offline. Run the same command again to install a newer release.
+The installer places **SUBTASHKENT.app** in your user Applications folder. The app includes its scenes and typeface and works offline. Run the same command again to install a newer release. The installer opens the updated version in a fresh window and keeps any previous session open.
 
 The [latest release](https://github.com/kocmocbitch/subtashkent-downloads/releases/latest) also includes the universal app as a ZIP for manual installation.
