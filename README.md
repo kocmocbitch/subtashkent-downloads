@@ -2,7 +2,7 @@
 
 SUBTASHKENT is a 3D projection studio for artwork and custom typography. Project SVGs, images or text onto seven spaces and move the projector and camera independently. Capture a still or render a complete camera loop as an H.264 MP4 at 30 fps. The Room tour preset follows a different path through each space.
 
-Frame options include 2048 × 2048 record covers, 1920 × 1080 widescreen and two Bandcamp backgrounds (1280 × 1440 and 1920 × 1440). Bandcamp stills export as JPEGs under 2 MB, with a page-width guide in the preview.
+Frame options include 2048 × 2048 record covers, 1920 × 1080 landscape, 1080 × 1920 portrait and two Bandcamp backgrounds (1280 × 1440 and 1920 × 1440). Bandcamp stills export as JPEGs under 2 MB, with a page-width guide in the preview. Adjust flight speed from 0.25× to 4× to slow down or speed up a complete camera loop in the preview and the exported MP4.
 
 ## Install
 
